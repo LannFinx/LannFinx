@@ -1,6 +1,6 @@
 <!-- HEADER BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:161B22&height=190&section=header&text=AHNAF%20ISA&fontSize=44&fontColor=D4AF37&fontAlignY=38&desc=Backend%20Engineer%20%7C%20API%20Architecture%20%26%20Real-Time%20Systems&descAlignY=60&descSize=16&descColor=E6EDF3" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:161B22&height=190&section=header&text=AHNAF%20ISA&fontSize=44&fontColor=D4AF37&fontAlignY=38&desc=Backend%20Engineer%20%7C%20API%20Architecture%20and%20Real-Time%20Systems&descAlignY=60&descSize=16&descColor=E6EDF3" width="100%" alt="Header Banner" />
 </div>
 
 <!-- TYPING SUBHEADER -->
@@ -13,10 +13,10 @@
   <a href="https://ahnafisa.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-ahnafisa.vercel.app-D4AF37?style=for-the-badge&logo=vercel&logoColor=0D1117" alt="Portfolio" />
   </a>
-  <a href="https://linkedin.com/in/USERNAME_LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/m-ahnaf-isa-hammam-lisualla-896887330" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" />
   </a>
-  <a href="mailto:EMAIL_KAMU@gmail.com">
+  <a href="mailto:ahnafisa02@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-161B22?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email" />
   </a>
 </div>
